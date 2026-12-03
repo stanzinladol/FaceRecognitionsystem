@@ -1,0 +1,7 @@
+dataset/
+attendance.db
+trainer.yml
+__pycache__/
+*.pyc
+.DS_Store
+venv/
